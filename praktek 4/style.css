@@ -1,0 +1,68 @@
+        body {
+            background-color: azure;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        h1 {
+            color: darkgreen;
+        }
+        p {
+            text-align: justify;
+            width: auto;
+            line-height: 1.5;
+        }
+        .foto {
+            background-color: transparent;
+            text-align: center;
+            margin: 12px auto;
+        }
+        .foto img {
+            width: 23%;
+            
+        }
+        .promo {
+            max-width: 700px;
+            margin: 24px auto;
+            padding: 18px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .cod {
+            text-align: center;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cod p {
+            background-color: aqua;
+            border: 1px dotted red;
+            text-align: center;
+            font-weight: bold;
+            color: blue;
+        } 
+        #tombol {
+            background-color: orange;
+            color: red;
+            text-align: center;
+            font-weight: bold;
+            display: block;
+            margin-right: auto;
+            margin-left: auto;
+        }
+img.alpukat{
+    border: 2px solid green;
+    border-radius: 10px;
+    width: 300px;
+    border-style: dashed dotted;
+    padding: 20px;
+}
+img.alpukat{
+    border-style:solid;
+    border-width: thin medium thick 12px;
+    padding: 20px;
+    border-color: red green blue yellow;
+}
+h1.top{
+    text-align: center;
+    color: green;
+}
+
